@@ -1,1 +1,23 @@
-<meta http-equiv="refresh" content="0; url=https://hyperlinkadda3311.pinet.com">
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    var s = document.createElement('script');
+    s.src = 'https:' + '//sdk.minepi' + '.com/pi-sdk.js';
+    s.onload = function() { Pi.init({ version: "2.0" }); };
+    document.head.appendChild(s);
+  </script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:50px;">
+  <h2>Hyperlink</h2>
+  <button onclick="login()" style="padding:15px 30px;font-size:18px;background:#703d92;color:white;border:none;border-radius:10px;">Mit Pi starten</button>
+  <script>
+    function login() {
+      Pi.authenticate(['username']).then(function() {
+        window.location.href = 'https:' + '//hyperlinkadda3311' + '.pinet.com';
+      });
+    }
+  </script>
+</body>
+</html>
